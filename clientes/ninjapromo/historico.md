@@ -83,3 +83,9 @@
   busca do Facebook R$ 1,95. Idade/sexo sem padrão forte (manter Advantage+).
 - Proposto e NÃO aplicado (permissão negada 2x): tirar Audience Network, Threads e busca do Facebook
   do conjunto `120246605650060490`.
+
+## 2026-12-14
+- Márcio notou pedidos no WhatsApp por itens caros (TV, ar-condicionado) e quer trocar o mix "geral/barato"
+  do Divulga Ninja por categorias de ticket maior e sazonais. Os 2 melhores anúncios de Lead são TV Philco
+  e Ar Philco (confirma a demanda). Entregue lista de categorias para dez-fev (verão, Natal, 13º, volta às
+  aulas) com faixa de preço mínima sugerida. Pendente: ele configurar no Divulga Ninja e medir por categoria.
