@@ -25,6 +25,14 @@ Objetivo de posts e anúncios: clique no site e entrada no grupo.
 ## Ofertas
 - Postadas automaticamente nos grupos pelo sistema pago "Divulgador Ninja" (sem acesso pelo Claude).
 
+## Divulga Ninja (sistema que posta as ofertas nos grupos)
+- Painel: app.divulganinja.com.br > Anúncios Automáticos > NINJA PROMO (uma linha por loja).
+- NÃO tem filtro de preço, desconto mínimo, comissão mínima nem palavra-chave para excluir.
+- Mercado Livre: até 5 categorias, janela de horário, intervalo, template/cupom/slogan.
+- Shopee: categorias, "Priorização de ofertas" (Mais relevantes / Mais vendidos / Maiores comissões),
+  horário, intervalo. Palavras-chave para incluir só no Plano Master.
+- Curadoria manual: Últimas Promoções > "Adicionar no envio automático".
+
 ## Direct
 - Site oficial / entrada no grupo: https://ninjapromo.club/ . Resposta padrão para quem pergunta
   como entrar: mandar o site (decisão do Márcio, 13/11/2026).

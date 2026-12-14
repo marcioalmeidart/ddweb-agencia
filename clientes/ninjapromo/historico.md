@@ -89,3 +89,7 @@
   do Divulga Ninja por categorias de ticket maior e sazonais. Os 2 melhores anúncios de Lead são TV Philco
   e Ar Philco (confirma a demanda). Entregue lista de categorias para dez-fev (verão, Natal, 13º, volta às
   aulas) com faixa de preço mínima sugerida. Pendente: ele configurar no Divulga Ninja e medir por categoria.
+- Divulga Ninja mapeado (via extensão do Chrome): sem filtro de preço. Achado: Shopee com envio a cada
+  5 e 10 min (2 configurações) + ML a cada 20 min = centenas de mensagens/dia no grupo (provável causa de
+  saídas). Recomendado: ML 1h, Shopee 1h30 com "Maiores comissões", ~20-25 ofertas/dia, e esclarecer a
+  2ª configuração.
